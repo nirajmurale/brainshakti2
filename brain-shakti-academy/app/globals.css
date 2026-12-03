@@ -1476,3 +1476,6 @@ footer .vision{color:#fff!important}
 .ig-grid:has(.ig-tall){align-items:start}
 /* An old phone rule for the class .ig-student also matched the student video cards; keep them normal cards */
 @media (max-width:620px){.ig-card.ig-student{display:flex;overflow:hidden;padding-bottom:0;scroll-snap-type:none}}
+
+/* Telugu is the default: hide the page for the moment it takes to switch from English */
+html.i18n-pending body{visibility:hidden}

@@ -171,8 +171,9 @@ export function initSite() {
     ].join("\n");
     lastWaUrl = `https://wa.me/${SETTINGS.registrationWhatsApp}?text=${encodeURIComponent(msg)}`;
 
-    // Open WhatsApp straight from the click so phones hand off to the app and browsers don't block it
-    const win = window.open(lastWaUrl, "_blank");
+    // Open the WhatsApp group invite straight from the click so phones hand off to the app and browsers don't block it.
+    // (The pre-filled details message stays available on the confirmation screen.)
+    const win = window.open(SETTINGS.whatsappGroupLink || lastWaUrl, "_blank");
     if (win) { try { win.opener = null; } catch {} }
     track("webinar_registration_whatsapp", { age_group: data.child_age_group, country_code: data.country_code });
 
@@ -299,6 +300,7 @@ export function initSite() {
       .observe(document.body, { childList: true, subtree: true, characterData: true });
     $$(".lang-switch button").forEach(b => b.addEventListener("click", () => { setLang(b.dataset.lang); if (typeof track === "function") track("language_switch", { lang: b.dataset.lang }); }));
     let saved = null; try { saved = localStorage.getItem("bsa-lang"); } catch (e) {}
-    if (saved === "te") setLang("te");
+    if (saved !== "en") setLang("te");   // Telugu by default; English only when the visitor chose it
+    document.documentElement.classList.remove("i18n-pending");
   })();
 }

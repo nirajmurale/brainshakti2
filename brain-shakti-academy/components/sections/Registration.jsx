@@ -76,15 +76,15 @@ export default function Registration() {
                 <path d="M5 12l5 5L20 7" />
               </svg>
             </div>
-            <h3>Almost done! Send the message on WhatsApp</h3>
-            <p style={{ margin: "6px 0 0" }}>WhatsApp has opened with your details filled in. Tap{" "}<b>Send</b>{" "}to complete your registration.</p>
+            <h3>You’re registered! Join the WhatsApp group</h3>
+            <p style={{ margin: "6px 0 0" }}>WhatsApp has opened the group invite. Tap{" "}<b>Join group</b>{" "}to get the live session link and reminders.</p>
             <p className="small" id="waBlocked" hidden style={{ marginTop: "8px" }}><b>WhatsApp didn’t open?</b>{" "}Use the button below.</p>
             <ol>
               <li><b>Join the WhatsApp group now.</b>{" "}The live session link and reminders are shared there.</li>
               <li><b>On the day,</b>{" "}join the live session using the link shared in the WhatsApp group.</li>
               <li><b>Attend live with your child.</b>{" "}The session is interactive and won’t be recorded.</li>
             </ol>
-            <div className="ctas" style={{ justifyContent: "center", marginTop: "16px" }}><a className="btn btn-cta" id="waResend" href="#" target="_blank" rel="noopener">OPEN WHATSAPP TO SEND</a>{" "}<a className="btn wa-btn" id="waGroup" href="#" target="_blank" rel="noopener">JOIN THE WHATSAPP GROUP</a></div>
+            <div className="ctas" style={{ justifyContent: "center", marginTop: "16px" }}><a className="btn wa-btn" id="waGroup" href="#" target="_blank" rel="noopener">JOIN THE WHATSAPP GROUP</a>{" "}<a className="btn btn-cta" id="waResend" href="#" target="_blank" rel="noopener">SEND MY DETAILS ON WHATSAPP</a></div>
             <p style={{ marginTop: "12px" }}>
               <button type="button" className="linkbtn" id="editDetails">Edit my details</button>
             </p>

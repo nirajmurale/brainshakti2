@@ -4,7 +4,7 @@ export const FOUNDER_IMG = "/images/founder/sriramalakshmi-vegi.jpg"; // supplie
 export const SETTINGS = {
   registrationWhatsApp: "919347676816",  // WhatsApp number that receives registrations (country code + number, no + or spaces). Confirm this number uses WhatsApp.
   registrationEndpoint: "",   // Optional: also send a copy to a CRM / Google Sheet webhook. Form handler URL (TagMango / CRM / Google Apps Script / Zapier webhook); receives a JSON POST
-  whatsappGroupLink: "https://chat.whatsapp.com/BAguz53HpIiC3TPsyPMJXz",  // from sriramalakshmi.com; replace with a webinar group if you use one
+  whatsappGroupLink: "https://chat.whatsapp.com/DmDZhqD1paAJkKS1oZCeqb?s=cl&p=a&iam=2",  // webinar group: the registration form's submit button opens this invite
   phone: "+91 93476 76816", email: "jnanajyoti.wellness@gmail.com",
   social: { instagram: "https://www.instagram.com/sriramalakshmi21_brainyoga", youtube: "https://youtube.com/@jnanajyoti08", facebook: "https://www.facebook.com/share/1FRhRDsMMG/" },
   privacyUrl: "",              // link to your Privacy Policy

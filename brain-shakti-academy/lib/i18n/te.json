@@ -228,7 +228,9 @@
   "Close video": "వీడియో మూసివేయండి",
   "Page sections": "పేజీ విభాగాలు",
   "Country code": "దేశ కోడ్",
-  "Our five learning strands": "మా ఐదు అభ్యాస విభాగాలు"
+  "Our five learning strands": "మా ఐదు అభ్యాస విభాగాలు",
+  "You’re registered! Join the WhatsApp group": "మీరు నమోదు చేసుకున్నారు! WhatsApp గ్రూప్‌లో చేరండి",
+  "SEND MY DETAILS ON WHATSAPP": "నా వివరాలను WhatsAppలో పంపండి"
  },
  "rich": {
   "Help Your Child Focus Better, Learn Better and Grow with Confidence.": "మీ పిల్లలు మెరుగ్గా ఏకాగ్రత సాధించి, మెరుగ్గా నేర్చుకుని, <em>ఆత్మవిశ్వాసంతో</em> ఎదగడానికి సహాయం చేయండి.",
@@ -240,7 +242,8 @@
   "WhatsApp didn’t open? Use the button below.": "<b>WhatsApp తెరుచుకోలేదా?</b> కింది బటన్‌ను ఉపయోగించండి.",
   "Join the WhatsApp group now. The live session link and reminders are shared there.": "<b>ఇప్పుడే WhatsApp గ్రూప్‌లో చేరండి.</b> ప్రత్యక్ష సెషన్ లింక్ మరియు రిమైండర్లు అక్కడ పంచుకుంటాము.",
   "On the day, join the live session using the link shared in the WhatsApp group.": "<b>ఆ రోజున,</b> WhatsApp గ్రూప్‌లో పంచుకున్న లింక్ ద్వారా ప్రత్యక్ష సెషన్‌లో చేరండి.",
-  "Attend live with your child. The session is interactive and won’t be recorded.": "<b>మీ పిల్లలతో కలిసి ప్రత్యక్షంగా పాల్గొనండి.</b> సెషన్ ఇంటరాక్టివ్‌గా ఉంటుంది, రికార్డ్ చేయబడదు."
+  "Attend live with your child. The session is interactive and won’t be recorded.": "<b>మీ పిల్లలతో కలిసి ప్రత్యక్షంగా పాల్గొనండి.</b> సెషన్ ఇంటరాక్టివ్‌గా ఉంటుంది, రికార్డ్ చేయబడదు.",
+  "WhatsApp has opened the group invite. Tap Join group to get the live session link and reminders.": "WhatsApp గ్రూప్ ఆహ్వానం తెరుచుకుంది. ప్రత్యక్ష సెషన్ లింక్ మరియు రిమైండర్ల కోసం <b>Join group</b> నొక్కండి."
  },
  "title": "బ్రెయిన్ పవర్ 10X | తల్లిదండ్రులు & 5–17 ఏళ్ల పిల్లల కోసం ఉచిత ప్రత్యక్ష వెబినార్ | బ్రెయిన్ శక్తి అకాడమీ",
  "patterns": [
