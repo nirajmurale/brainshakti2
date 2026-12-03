@@ -1463,3 +1463,8 @@ footer .vision{color:#fff!important}
   .swipe>.extra[hidden]{display:flex!important}
   #moreStudents,#moreReviews{display:none!important}
 }
+
+/* Video cards: show only the video picture. Instagram's profile bar (top) and
+   likes / comments / share area (bottom) are cropped out of view. */
+.ig-media.ig-live{position:relative;height:auto!important;aspect-ratio:4/5!important;overflow:hidden;background:#000}
+.ig-media.ig-live iframe{position:absolute;left:0;top:-56px;width:100%;height:calc(100% + 56px + 360px)!important}

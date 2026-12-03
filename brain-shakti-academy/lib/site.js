@@ -76,13 +76,7 @@ export function initSite() {
       <div class="ig-media ig-live">
         <iframe src="${src}" title="${label} video ${i + 1}" loading="lazy" scrolling="no" allowtransparency="true"
           allow="autoplay; encrypted-media; picture-in-picture; clipboard-write; fullscreen" allowfullscreen></iframe>
-      </div>
-      <div class="ig-foot">
-        <span class="ig-kind">${label} · Video ${i + 1}</span>
-        <a class="ig-open" href="${url}" target="_blank" rel="noopener">Open on Instagram ↗</a>
       </div>`;
-    if (kind === "student") card.querySelector(".ig-foot").remove();  // student videos: no caption or Instagram link under the video
-    else card.querySelector(".ig-open").addEventListener("click", () => track("instagram_open", { category: kind, video: i + 1 }));
     return card;
   }
   function textCard(r) {
