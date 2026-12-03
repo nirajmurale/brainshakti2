@@ -1469,10 +1469,10 @@ footer .vision{color:#fff!important}
 .ig-media.ig-live{position:relative;height:auto!important;aspect-ratio:4/5!important;overflow:hidden;background:#000}
 .ig-media.ig-live iframe{position:absolute;left:0;top:-56px;width:100%;height:calc(100% + 56px + 360px)!important}
 
-/* Tall (full-screen phone) videos: Instagram plays these at phone shape, pinned to the left of
-   its player. The card takes the phone shape and the player is widened so the video fills it. */
+/* Tall (full-screen phone) videos: Instagram plays these at phone shape in the middle of its player.
+   The card takes the phone shape; the player is widened and centred so the video fills the card. */
 .ig-tall .ig-media.ig-live{aspect-ratio:9/16!important;width:100%}
-.ig-tall .ig-media.ig-live iframe{width:142.2%!important;height:calc(100% + 56px + 520px)!important}
+.ig-tall .ig-media.ig-live iframe{width:142.2%!important;left:-21.1%!important;height:calc(100% + 56px + 520px)!important}
 .ig-grid:has(.ig-tall){align-items:start}
 /* An old phone rule for the class .ig-student also matched the student video cards; keep them normal cards */
 @media (max-width:620px){.ig-card.ig-student{display:flex;overflow:hidden;padding-bottom:0;scroll-snap-type:none}}
