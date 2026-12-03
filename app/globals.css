@@ -1454,3 +1454,12 @@ footer .vision{color:#fff!important}
 .wa-chat:hover .wa-chat-tip,.wa-chat:focus-visible .wa-chat-tip{opacity:1}
 @media (max-width:760px){.wa-chat{width:54px;height:54px;right:14px;bottom:calc(84px + env(safe-area-inset-bottom,0px))}.wa-chat svg{width:30px;height:30px}.wa-chat-tip{display:none}}
 @media (prefers-reduced-motion:reduce){.wa-chat,.wa-chat-tip{transition:none}}
+
+/* Phones: student videos and written parent testimonials scroll left/right like the parent videos */
+@media (max-width:620px){
+  [data-ig="student"].swipe,.text-grid.swipe{max-width:none!important;margin-left:0;margin-right:0;display:grid;grid-auto-flow:column;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  [data-ig="student"].swipe{grid-auto-columns:min(86vw,360px)!important}
+  .text-grid.swipe{grid-auto-columns:82%!important;align-items:stretch}
+  .swipe>.extra[hidden]{display:flex!important}
+  #moreStudents,#moreReviews{display:none!important}
+}

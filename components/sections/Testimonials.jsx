@@ -9,7 +9,7 @@ export default function Testimonials() {
         </div>
         <div className="t-sub" id="what-parents-say">
           <h3 className="t-sub-h"><span>01</span>What Parents Say</h3>
-          <div className="text-grid" data-text=""></div>
+          <div className="text-grid swipe" data-text=""></div>
           <div className="center">
             <button type="button" className="btn-more" id="moreReviews" aria-expanded="false" hidden></button>
           </div>
