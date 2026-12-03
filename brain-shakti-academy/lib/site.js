@@ -68,10 +68,11 @@ export function initSite() {
   igModal.addEventListener("close", () => { igModal.querySelector(".ig-modal-frame").replaceChildren(); igReturn && igReturn.focus(); });
   igModal.querySelector(".ig-close").addEventListener("click", () => igModal.close());
   igModal.addEventListener("click", e => { if (e.target === igModal) igModal.close(); });
-  function igCard(url, i, kind) {
+  function igCard(video, i, kind) {
+    const url = typeof video === "string" ? video : video.url;
     const label = kind === "parent" ? "Parent review" : "Student experience";
     const src = igEmbedUrl(url);
-    const card = document.createElement("article"); card.className = `ig-card ig-${kind} rv`;
+    const card = document.createElement("article"); card.className = `ig-card ig-${kind} rv${video.tall ? " ig-tall" : ""}`;
     card.innerHTML = `
       <div class="ig-media ig-live">
         <iframe src="${src}" title="${label} video ${i + 1}" loading="lazy" scrolling="no" allowtransparency="true"

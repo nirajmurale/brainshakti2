@@ -21,11 +21,13 @@ export const SETTINGS = {
   logo: "",   // Client logo: put the file in images/brand/ and set e.g. "images/brand/brain-shakti-logo.png". Empty = current text mark.
   blindfoldVideo: "",   // Optional: an Instagram link to a blindfold-training video; it replaces the image in the Signature Blindfold section.
   // Instagram videos (links exactly as supplied). Student and parent videos are kept separate.
+  // A video written as { url: "...", tall: true } gets a tall, phone-shaped card. Use it for
+  // full-screen phone videos that otherwise play small in the left part of the card.
   instagram: {
     student: [
-      "https://www.instagram.com/reel/DeZXx1Xz5oh/?knvt=MWQ3cTlmcWxrbDBtcw==",
-      "https://www.instagram.com/reel/De4ESS9Tnu8/?bqrl=MW1oa3h5NGIyanJnMA==",
-      "https://www.instagram.com/reel/DgP6pXIzcFw/?fqnt=aGVuczdhcWtuN2d0",
+      { url: "https://www.instagram.com/reel/DeZXx1Xz5oh/?knvt=MWQ3cTlmcWxrbDBtcw==", tall: true },
+      { url: "https://www.instagram.com/reel/De4ESS9Tnu8/?bqrl=MW1oa3h5NGIyanJnMA==", tall: true },
+      { url: "https://www.instagram.com/reel/DgP6pXIzcFw/?fqnt=aGVuczdhcWtuN2d0", tall: true },
       "https://www.instagram.com/reel/DSxN25zkzN6/?dmpr=MWVxandoODdjeHlvdg%3D%3D",
       "https://www.instagram.com/reel/DUdNecfEy-B/?fqnt=MTI5MXdvYm9kZmNpZQ%3D%3D"
     ],
