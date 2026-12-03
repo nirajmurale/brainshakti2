@@ -28,7 +28,7 @@ export const SETTINGS = {
       { url: "https://www.instagram.com/reel/DeZXx1Xz5oh/?knvt=MWQ3cTlmcWxrbDBtcw==", tall: true },
       { url: "https://www.instagram.com/reel/De4ESS9Tnu8/?bqrl=MW1oa3h5NGIyanJnMA==", tall: true },
       { url: "https://www.instagram.com/reel/DgP6pXIzcFw/?fqnt=aGVuczdhcWtuN2d0", tall: true },
-      "https://www.instagram.com/reel/DSxN25zkzN6/?dmpr=MWVxandoODdjeHlvdg%3D%3D",
+      "https://www.instagram.com/reel/DWeUlK2E2Uq/?gwpx=MWI1aGtyb2NlMmM4Yg%3D%3D",
       "https://www.instagram.com/reel/DUdNecfEy-B/?fqnt=MTI5MXdvYm9kZmNpZQ%3D%3D"
     ],
     parent: [
