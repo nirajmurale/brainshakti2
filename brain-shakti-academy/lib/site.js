@@ -81,7 +81,8 @@ export function initSite() {
         <span class="ig-kind">${label} · Video ${i + 1}</span>
         <a class="ig-open" href="${url}" target="_blank" rel="noopener">Open on Instagram ↗</a>
       </div>`;
-    card.querySelector(".ig-open").addEventListener("click", () => track("instagram_open", { category: kind, video: i + 1 }));
+    if (kind === "student") card.querySelector(".ig-foot").remove();  // student videos: no caption or Instagram link under the video
+    else card.querySelector(".ig-open").addEventListener("click", () => track("instagram_open", { category: kind, video: i + 1 }));
     return card;
   }
   function textCard(r) {
